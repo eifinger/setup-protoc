@@ -968,5 +968,17 @@
     "protoc-36.2-osx-x86_64.zip": "228cc7add4616cc14ca5e80dee83209d44449a7aee95a914ae748fa374efb078",
     "protoc-36.2-win32.zip": "031777688173e6414cfaead74da4c16d7cf2da490bca4e0d0c2458008587f105",
     "protoc-36.2-win64.zip": "f0c128dc0d8492eceece83bb459a4c0e316764b929ffbf1aa416357fd644edd3"
+  },
+  "37.0": {
+    "protoc-37.0-linux-aarch_64.zip": "65c266336ad9eaa4ba9eea385ba33f226286dedb04f299bc428f359bafa78460",
+    "protoc-37.0-linux-ppcle_64.zip": "8a6739dd9f8fff4bb7d246e7df883627b64956704c4327a8ab9ffaca30570708",
+    "protoc-37.0-linux-s390_64.zip": "781a146bf3a45e28c91133e0c7af4ffcfe3967d31180ada4e19dd51f2c633b00",
+    "protoc-37.0-linux-x86_32.zip": "5af96a8f32acdb50d1a77c8978694a88e7850621dd0b0f9236967a3d2038dfd0",
+    "protoc-37.0-linux-x86_64.zip": "afa8f4004b4c8f446c03359258f6819d57bf061e6a92d5d52b42949a28c6ba88",
+    "protoc-37.0-osx-aarch_64.zip": "72926acc267c6da43ae81b8d1ba099c700a6a453d517e44ee12980f05cd59be5",
+    "protoc-37.0-osx-universal_binary.zip": "98cdf5b2aabb6f02648b21e2940faca114997da183c758411000654990d60fce",
+    "protoc-37.0-osx-x86_64.zip": "2ae4e1a0ca71e5739b744671869cce9fde774191d49da2fe88a945c2f8429cea",
+    "protoc-37.0-win32.zip": "64001ae7d7ab23245e11e6583528328704ed6644e6cee47024233ce628ce2b61",
+    "protoc-37.0-win64.zip": "52c6d9c7e3172f1b4fdd4fe4701f6f743acd95a0cb8cbc8d780cf540ce98ec54"
   }
 }
